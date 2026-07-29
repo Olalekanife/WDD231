@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Ibadan Chamber of Commerce | Thank You</title>
+
+    <meta name="description" content="Thank you for applying to join the Ibadan Chamber of Commerce.">
+
+    <meta name="author" content="Ifeoluwa Olalekan">
+
+    <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Ibadan Chamber of Commerce">
+    <meta property="og:description" content="Thank you for your membership application.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://olalekanife.github.io/wdd231/chamber/thankyou.html">
+    <meta property="og:image" content="https://olalekanife.github.io/wdd231/chamber/images/logo.svg">
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="styles/normalize.css">
+    <link rel="stylesheet" href="styles/small.css">
+    <link rel="stylesheet" href="styles/larger.css">
+
+    <!-- JavaScript -->
+    <script src="scripts/navigation.js" defer></script>
+    <script src="scripts/date.js" defer></script>
+    <script src="scripts/thankyou.js" defer></script>
+
+</head>
+
+<body>
+
+    <header>
+
+        <div class="logo-name">
+
+            <img src="images/logo.svg" alt="Ibadan Chamber Logo" width="60" height="60">
+
+            <div>
+
+                <h2>Ibadan</h2>
+
+                <span>Chamber of Commerce</span>
+
+            </div>
+
+        </div>
+
+        <button id="menu" aria-label="Toggle Navigation" aria-expanded="false" aria-controls="navMenu">
+        </button>
+
+        <nav id="navMenu">
+
+            <ul class="navigation">
+
+                <li><a href="index.html">Home</a></li>
+
+                <li><a href="discover.html">Discover</a></li>
+
+                <li><a href="directory.html">Directory</a></li>
+
+                <li><a href="join.html">Join</a></li>
+
+            </ul>
+
+        </nav>
+
+    </header>
+
+    <main>
+
+        <section class="thankyou-card">
+
+            <h1>🎉 Thank You!</h1>
+
+            <p>
+                Your membership application has been received successfully.
+                Below is a summary of the information you submitted.
+            </p>
+
+            <div class="info-grid">
+
+                <div>
+                    <strong>First Name</strong>
+                    <span id="firstname"></span>
+                </div>
+
+                <div>
+                    <strong>Last Name</strong>
+                    <span id="lastname"></span>
+                </div>
+
+                <div>
+                    <strong>Email</strong>
+                    <span id="email"></span>
+                </div>
+
+                <div>
+                    <strong>Mobile Number</strong>
+                    <span id="phone"></span>
+                </div>
+
+                <div>
+                    <strong>Business Name</strong>
+                    <span id="organization"></span>
+                </div>
+
+                <div>
+                    <strong>Application Submitted</strong>
+                    <span id="timestamp"></span>
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+
+        <section>
+
+            <h3>Ibadan Chamber of Commerce</h3>
+
+            <p>
+                Dugbe Business District<br>
+                Ibadan, Oyo State<br>
+                Nigeria
+            </p>
+
+            <p>info@ibadanchamber.org</p>
+
+            <p>+234 800 123 4567</p>
+
+        </section>
+
+        <section class="social">
+
+            <a href="https://github.com/Olalekanife" target="_blank" aria-label="GitHub">
+
+                <i class="fab fa-github"></i>
+
+            </a>
+
+            <a href="#" aria-label="Facebook">
+
+                <i class="fab fa-facebook"></i>
+
+            </a>
+
+            <a href="#" aria-label="LinkedIn">
+
+                <i class="fab fa-linkedin"></i>
+
+            </a>
+
+        </section>
+
+        <section>
+
+            <p>
+
+                &copy;
+
+                <span id="currentyear"></span>
+
+                Ifeoluwa Olalekan
+
+            </p>
+
+            <p>WDD 231 Chamber Project</p>
+
+            <p id="lastModified"></p>
+
+        </section>
+
+    </footer>
+
+</body>
+
+</html>

@@ -2,6 +2,26 @@
    Week 3 Home Page
 ========================================== */
 
+html {
+    min-height: 100%;
+    background: radial-gradient(circle at top left, rgba(37, 99, 235, .14), transparent 25%),
+        radial-gradient(circle at bottom right, rgba(59, 130, 246, .1), transparent 18%);
+}
+
+body {
+    margin: 0;
+    font-family: var(--font-family, "Poppins", sans-serif);
+    background: linear-gradient(180deg, #eaf2ff 0%, #f8fbff 45%, #ffffff 100%);
+    color: #1e293b;
+    line-height: 1.6;
+    min-height: 100vh;
+}
+
+main {
+    position: relative;
+    z-index: 1;
+}
+
 /* Hero */
 
 .hero {
@@ -166,4 +186,262 @@
 
 #spotlight-container .member-card a:hover {
     color: var(--accent-color);
+}
+
+/* ==========================================
+   WEEK 4 - JOIN PAGE
+========================================== */
+
+/* Join Layout */
+
+.join-container {
+    display: grid;
+    gap: 2rem;
+    margin: 2rem auto;
+    padding: 0 1rem;
+    max-width: 1200px;
+}
+
+/* ==========================
+   Form
+========================== */
+
+form {
+    background: rgba(255, 255, 255, 0.98);
+    padding: 2rem;
+    border-radius: var(--radius);
+    border: 1px solid rgba(15, 23, 42, .08);
+    box-shadow: 0 20px 45px rgba(15, 23, 42, .08);
+}
+
+form label {
+    display: block;
+    margin-bottom: 1rem;
+    font-weight: 600;
+    color: var(--primary-color);
+}
+
+form input,
+form select,
+form textarea {
+    display: block;
+    width: 100%;
+    margin-top: .5rem;
+    padding: .95rem 1rem;
+    border: 1px solid rgba(15, 23, 42, .12);
+    border-radius: 12px;
+    font: inherit;
+    background: #f8fbff;
+}
+
+form textarea {
+    resize: vertical;
+    min-height: 120px;
+}
+
+form input:focus,
+form select:focus,
+form textarea:focus {
+    outline: 3px solid rgba(37, 99, 235, .25);
+    border-color: var(--secondary-color);
+}
+
+.submit-btn {
+    width: 100%;
+    border: none;
+    margin-top: 1rem;
+    padding: .9rem;
+    font-size: 1rem;
+    font-weight: 700;
+    cursor: pointer;
+    color: var(--primary-color);
+    background: var(--accent-color);
+    border-radius: 10px;
+    box-shadow: 0 8px 18px rgba(15, 23, 42, .14);
+    text-transform: uppercase;
+    letter-spacing: .02em;
+    transition: background .3s ease, transform .2s ease, color .2s ease;
+}
+
+.submit-btn:hover {
+    background: var(--secondary-color);
+    transform: translateY(-1px);
+}
+
+.membership-card button,
+.membership-card a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: .35rem;
+    text-decoration: none;
+    color: var(--surface-color);
+    background: var(--secondary-color);
+    padding: .75rem 1rem;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    transition: background .3s ease, transform .2s ease, color .2s ease;
+}
+
+.membership-card button:hover,
+.membership-card a:hover {
+    background: var(--primary-color);
+    transform: translateY(-1px);
+}
+
+/* ==========================
+   Membership Cards
+========================== */
+
+.membership-cards {
+    display: grid;
+    gap: 1rem;
+}
+
+.membership-card {
+    background: var(--surface-color);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    padding: 1.5rem;
+    text-align: center;
+
+    opacity: 0;
+    transform: translateY(30px);
+
+    animation: fadeUp .8s ease forwards;
+}
+
+.membership-card:nth-child(1) {
+    animation-delay: .2s;
+}
+
+.membership-card:nth-child(2) {
+    animation-delay: .4s;
+}
+
+.membership-card:nth-child(3) {
+    animation-delay: .6s;
+}
+
+.membership-card:nth-child(4) {
+    animation-delay: .8s;
+}
+
+.membership-card h2 {
+    color: var(--primary-color);
+    margin-bottom: .75rem;
+}
+
+.membership-card p {
+    margin-bottom: 1rem;
+}
+
+.membership-card a {
+    display: inline-block;
+    text-decoration: none;
+    color: white;
+    background: var(--secondary-color);
+    padding: .6rem 1rem;
+    border-radius: 6px;
+    transition: background .3s ease;
+}
+
+.membership-card a:hover {
+    background: var(--primary-color);
+}
+
+/* ==========================
+   Dialog
+========================== */
+
+dialog {
+    width: min(90%, 500px);
+    border: none;
+    border-radius: var(--radius);
+    padding: 2rem;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, .25);
+}
+
+dialog::backdrop {
+    background: rgba(0, 0, 0, .55);
+}
+
+dialog h2 {
+    margin-top: 0;
+    color: var(--primary-color);
+}
+
+dialog p {
+    margin: 1rem 0 1.5rem;
+    line-height: 1.6;
+}
+
+.close-btn {
+    border: none;
+    cursor: pointer;
+    padding: .7rem 1.2rem;
+    color: white;
+    background: var(--primary-color);
+    border-radius: 6px;
+    transition: background .3s ease;
+}
+
+.close-btn:hover {
+    background: var(--secondary-color);
+}
+
+/* ==========================
+   Thank You Page
+========================== */
+
+.thankyou-card {
+    max-width: 700px;
+    margin: 2rem auto;
+    padding: 2rem;
+    background: var(--surface-color);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+}
+
+.thankyou-card h1 {
+    text-align: center;
+    margin-bottom: 1rem;
+}
+
+.info-grid {
+    display: grid;
+    gap: 1rem;
+    margin-top: 2rem;
+}
+
+.info-grid div {
+    background: white;
+    padding: 1rem;
+    border-left: 5px solid var(--secondary-color);
+    border-radius: 6px;
+}
+
+.info-grid strong {
+    display: block;
+    margin-bottom: .3rem;
+    color: var(--primary-color);
+}
+
+/* ==========================
+   Animation
+========================== */
+
+@keyframes fadeUp {
+
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
 }

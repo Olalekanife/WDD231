@@ -135,3 +135,24 @@
     }
 
 }
+
+/* ==========================================
+   WEEK 4 - JOIN PAGE DESKTOP
+========================================== */
+
+@media only screen and (min-width: 768px) {
+
+    .join-container {
+        grid-template-columns: 2fr 1fr;
+        align-items: start;
+        gap: 2rem;
+        max-width: 1200px;
+        margin: 0 auto;
+    }
+
+    .membership-cards {
+        position: sticky;
+        top: 2rem;
+    }
+
+}
