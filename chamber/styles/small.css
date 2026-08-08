@@ -445,3 +445,66 @@ dialog p {
     }
 
 }
+
+/* ==========================================
+   DISCOVER PAGE - SMALL SCREEN
+========================================== */
+
+.visitor-message {
+    background: var(--secondary-color);
+    color: white;
+    padding: 1rem;
+    margin: 1rem 0 2rem;
+    border-radius: var(--radius);
+    text-align: center;
+}
+
+.discover-grid {
+    display: grid;
+    gap: 1.5rem;
+}
+
+.discover-card {
+    background: var(--surface-color);
+    padding: 1rem;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+}
+
+.discover-card h2 {
+    margin-top: 0;
+    color: var(--primary-color);
+}
+
+.discover-card figure {
+    margin: 1rem 0;
+}
+
+.discover-card img {
+    width: 100%;
+    height: auto;
+    border-radius: 0.5rem;
+}
+
+.discover-card address {
+    font-style: normal;
+    font-size: 0.9rem;
+    margin-bottom: 1rem;
+}
+
+.discover-card p {
+    font-size: 0.95rem;
+}
+
+.discover-card button {
+    background: var(--secondary-color);
+    color: white;
+    border: none;
+    padding: 0.7rem 1rem;
+    border-radius: 0.4rem;
+    cursor: pointer;
+}
+
+.discover-card button:hover {
+    background: var(--primary-color);
+}
