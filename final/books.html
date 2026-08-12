@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Book & Reading Hub | Explore Books</title>
+
+    <meta name="description"
+        content="Explore books, discover new genres, search for your next great read, and save your favorite books at Book & Reading Hub.">
+
+    <meta name="author" content="Ifeoluwa Olalekan">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Book & Reading Hub | Explore Books">
+    <meta property="og:description" content="Discover books, explore different genres, and find your next great read.">
+    <meta property="og:image" content="https://olalekanife.github.io/wdd231/final/images/og-image.webp">
+    <meta property="og:url" content="https://olalekanife.github.io/wdd231/final/books.html">
+    <meta property="og:type" content="website">
+
+    <!-- Favicon -->
+    <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@400;500;600&display=swap"
+        rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="styles/main.css">
+
+    <!-- JavaScript -->
+    <script type="module" src="scripts/main.js"></script>
+</head>
+
+<body>
+
+    <header class="site-header">
+
+        <div class="header-container">
+
+            <a href="index.html" class="logo">
+                <span class="logo-icon">📚</span>
+                <span>Book & Reading Hub</span>
+            </a>
+
+            <button id="menu-button" class="menu-button" type="button" aria-label="Open navigation menu"
+                aria-expanded="false" aria-controls="primary-nav">
+                ☰
+            </button>
+
+            <nav id="primary-nav" class="primary-nav" aria-label="Main navigation">
+
+                <a href="index.html">Home</a>
+
+                <a href="books.html" class="active" aria-current="page">
+                    Explore Books
+                </a>
+
+                <a href="join.html">
+                    Join
+                </a>
+
+            </nav>
+
+        </div>
+
+    </header>
+
+    <main>
+
+        <!-- Page Introduction -->
+
+        <section class="page-hero">
+
+            <div class="container">
+
+                <p class="eyebrow">DISCOVER YOUR NEXT READ</p>
+
+                <h1>Explore Our Books</h1>
+
+                <p>
+                    Search through our collection, explore different genres,
+                    and find books that match your interests.
+                </p>
+
+            </div>
+
+        </section>
+
+        <!-- Search and Filter -->
+
+        <section class="book-tools container">
+
+            <div class="search-box">
+
+                <label for="search">
+                    Search books
+                </label>
+
+                <input type="search" id="search" name="search" placeholder="Search by title or author"
+                    autocomplete="off">
+
+            </div>
+
+            <div class="category-box">
+
+                <label for="category">
+                    Filter by genre
+                </label>
+
+                <select id="category" name="category">
+
+                    <option value="all">
+                        All Genres
+                    </option>
+
+                </select>
+
+            </div>
+
+        </section>
+
+        <!-- Favorite Message -->
+
+        <div id="favorite-message" class="favorite-message" role="status" aria-live="polite">
+        </div>
+
+        <!-- Books -->
+
+        <section class="books-section container">
+
+            <div class="section-heading">
+
+                <p class="eyebrow">BOOK COLLECTION</p>
+
+                <h2>Find Something You'll Love</h2>
+
+                <p>
+                    Browse our collection and select a book to learn more
+                    about it.
+                </p>
+
+            </div>
+
+            <div id="book-container" class="book-grid">
+
+                <p>
+                    Loading books...
+                </p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Book Details Modal -->
+
+    <dialog id="book-modal" class="book-modal">
+
+        <button id="close-modal" class="close-modal" type="button" aria-label="Close book details">
+            &times;
+        </button>
+
+        <div id="modal-content" class="modal-content">
+
+            <!-- JavaScript inserts book details here -->
+
+        </div>
+
+    </dialog>
+
+    <footer class="site-footer">
+
+        <div class="footer-container">
+
+            <div>
+
+                <h2>Book & Reading Hub</h2>
+
+                <p>
+                    Discover books. Build your reading habit.
+                    Find stories worth remembering.
+                </p>
+
+            </div>
+
+            <div>
+
+                <h3>Quick Links</h3>
+
+                <a href="index.html">
+                    Home
+                </a>
+
+                <a href="books.html">
+                    Explore Books
+                </a>
+
+                <a href="join.html">
+                    Join
+                </a>
+
+                <a href="attributions.html">
+                    Attributions
+                </a>
+
+            </div>
+
+            <div>
+
+                <h3>Project</h3>
+
+                <p>
+                    WDD 231 Individual Website Project
+                </p>
+
+                <p>
+                    &copy;
+                    <span id="current-year"></span>
+                    Ifeoluwa Olalekan
+                </p>
+
+                <p>
+                    <a href="#" aria-label="Project demonstration video">
+                        Project Video
+                    </a>
+                </p>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+</body>
+
+</html>

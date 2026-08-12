@@ -1,0 +1,152 @@
+[
+    {
+        "id": 1,
+        "title": "Things Fall Apart",
+        "author": "Chinua Achebe",
+        "genre": "African Literature",
+        "year": 1958,
+        "pages": 209,
+        "description": "A classic Nigerian novel that explores Igbo culture, tradition, identity, and the effects of colonialism.",
+        "image": "things-fall-apart.webp"
+    },
+    {
+        "id": 2,
+        "title": "The Great Gatsby",
+        "author": "F. Scott Fitzgerald",
+        "genre": "Classic",
+        "year": 1925,
+        "pages": 180,
+        "description": "A story of ambition, wealth, love, and the American Dream during the Jazz Age.",
+        "image": "great-gatsby.webp"
+    },
+    {
+        "id": 3,
+        "title": "Pride and Prejudice",
+        "author": "Jane Austen",
+        "genre": "Romance",
+        "year": 1813,
+        "pages": 279,
+        "description": "A beloved novel about love, family, social expectations, and first impressions.",
+        "image": "pride-and-prejudice.webp"
+    },
+    {
+        "id": 4,
+        "title": "1984",
+        "author": "George Orwell",
+        "genre": "Dystopian",
+        "year": 1949,
+        "pages": 328,
+        "description": "A powerful dystopian novel about surveillance, political control, freedom, and truth.",
+        "image": "1984.webp"
+    },
+    {
+        "id": 5,
+        "title": "To Kill a Mockingbird",
+        "author": "Harper Lee",
+        "genre": "Classic",
+        "year": 1960,
+        "pages": 281,
+        "description": "A coming-of-age story exploring justice, prejudice, compassion, and moral courage.",
+        "image": "to-kill-a-mockingbird.webp"
+    },
+    {
+        "id": 6,
+        "title": "The Hobbit",
+        "author": "J. R. R. Tolkien",
+        "genre": "Fantasy",
+        "year": 1937,
+        "pages": 310,
+        "description": "An adventurous fantasy tale following Bilbo Baggins on an unexpected journey.",
+        "image": "the-hobbit.webp"
+    },
+    {
+        "id": 7,
+        "title": "Atomic Habits",
+        "author": "James Clear",
+        "genre": "Self Development",
+        "year": 2018,
+        "pages": 320,
+        "description": "A practical guide to building better habits through small and consistent improvements.",
+        "image": "atomic-habits.webp"
+    },
+    {
+        "id": 8,
+        "title": "The Alchemist",
+        "author": "Paulo Coelho",
+        "genre": "Fiction",
+        "year": 1988,
+        "pages": 208,
+        "description": "A philosophical adventure about following your dreams and discovering your purpose.",
+        "image": "the-alchemist.webp"
+    },
+    {
+        "id": 9,
+        "title": "Becoming",
+        "author": "Michelle Obama",
+        "genre": "Biography",
+        "year": 2018,
+        "pages": 448,
+        "description": "A personal memoir reflecting on family, identity, education, career, and public service.",
+        "image": "becoming.webp"
+    },
+    {
+        "id": 10,
+        "title": "The Power of Now",
+        "author": "Eckhart Tolle",
+        "genre": "Self Development",
+        "year": 1997,
+        "pages": 236,
+        "description": "A guide to developing greater awareness and learning to live more fully in the present moment.",
+        "image": "power-of-now.webp"
+    },
+    {
+        "id": 11,
+        "title": "Harry Potter and the Philosopher's Stone",
+        "author": "J. K. Rowling",
+        "genre": "Fantasy",
+        "year": 1997,
+        "pages": 223,
+        "description": "A young wizard begins his magical education and discovers a hidden world of friendship and adventure.",
+        "image": "harry-potter.webp"
+    },
+    {
+        "id": 12,
+        "title": "The Psychology of Money",
+        "author": "Morgan Housel",
+        "genre": "Finance",
+        "year": 2020,
+        "pages": 256,
+        "description": "An accessible exploration of how behavior, emotions, and personal experiences influence financial decisions.",
+        "image": "psychology-of-money.webp"
+    },
+    {
+        "id": 13,
+        "title": "Half of a Yellow Sun",
+        "author": "Chimamanda Ngozi Adichie",
+        "genre": "African Literature",
+        "year": 2006,
+        "pages": 448,
+        "description": "A historical novel that follows the lives of several characters during the Nigerian Civil War.",
+        "image": "half-of-a-yellow-sun.webp"
+    },
+    {
+        "id": 14,
+        "title": "The 7 Habits of Highly Effective People",
+        "author": "Stephen R. Covey",
+        "genre": "Self Development",
+        "year": 1989,
+        "pages": 381,
+        "description": "A personal development guide focused on principles, effectiveness, leadership, and meaningful growth.",
+        "image": "7-habits.webp"
+    },
+    {
+        "id": 15,
+        "title": "A Man Called Ove",
+        "author": "Fredrik Backman",
+        "genre": "Fiction",
+        "year": 2012,
+        "pages": 337,
+        "description": "A touching story about an isolated man whose life changes through unexpected friendship and community.",
+        "image": "a-man-called-ove.webp"
+    }
+]

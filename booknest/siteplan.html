@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>BookNest | Individual Website Site Plan</title>
+
+    <meta name="description"
+        content="Site plan for BookNest, a reading and book discovery website designed to help readers discover books and build better reading habits.">
+
+    <meta name="author" content="Ifeoluwa Olalekan">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Lora:wght@400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <style>
+        :root {
+            --primary-color: #243447;
+            --secondary-color: #d4a373;
+            --accent-color: #8b5e3c;
+            --background-color: #f8f5f0;
+            --surface-color: #ffffff;
+            --text-color: #263238;
+            --border-color: #ddd3c7;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: "Poppins", sans-serif;
+            background-color: var(--background-color);
+            color: var(--text-color);
+            line-height: 1.7;
+        }
+
+        header {
+            background-color: var(--primary-color);
+            color: white;
+            text-align: center;
+            padding: 2rem 1rem;
+        }
+
+        header h1 {
+            margin: 0 0 0.5rem;
+            font-family: "Lora", serif;
+            font-size: 2.5rem;
+        }
+
+        header p {
+            margin: 0;
+        }
+
+        main {
+            width: min(100% - 2rem, 1000px);
+            margin: 2rem auto;
+        }
+
+        section {
+            background-color: var(--surface-color);
+            margin-bottom: 1.5rem;
+            padding: 1.5rem;
+            border-left: 5px solid var(--secondary-color);
+            box-shadow: 0 2px 8px rgba(36, 52, 71, 0.08);
+        }
+
+        h2 {
+            margin-top: 0;
+            color: var(--primary-color);
+            font-family: "Lora", serif;
+            font-size: 1.7rem;
+        }
+
+        h3 {
+            color: var(--accent-color);
+        }
+
+        ul {
+            padding-left: 1.5rem;
+        }
+
+        li {
+            margin-bottom: 0.6rem;
+        }
+
+        .color-box {
+            display: inline-block;
+            width: 30px;
+            height: 30px;
+            margin-right: 0.5rem;
+            vertical-align: middle;
+            border: 1px solid var(--border-color);
+        }
+
+        .primary {
+            background-color: var(--primary-color);
+        }
+
+        .secondary {
+            background-color: var(--secondary-color);
+        }
+
+        .accent {
+            background-color: var(--accent-color);
+        }
+
+        .wireframe-container {
+            display: grid;
+            gap: 2rem;
+        }
+
+        .wireframe {
+            border: 2px solid var(--primary-color);
+            padding: 1rem;
+            background-color: #ffffff;
+        }
+
+        .wireframe h3 {
+            text-align: center;
+            margin-top: 0;
+        }
+
+        .box {
+            border: 2px solid #555;
+            padding: 0.8rem;
+            margin-bottom: 0.7rem;
+            text-align: center;
+            background-color: #eeeeee;
+        }
+
+        .hero-box {
+            min-height: 80px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .book-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 0.7rem;
+        }
+
+        .book-grid .box {
+            margin: 0;
+        }
+
+        footer {
+            background-color: var(--primary-color);
+            color: white;
+            text-align: center;
+            padding: 1.5rem;
+        }
+
+        footer p {
+            margin: 0.3rem;
+        }
+
+        @media (min-width: 700px) {
+            .wireframe-container {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>BookNest</h1>
+        <p>Individual Website Project Site Plan</p>
+    </header>
+
+    <main>
+
+        <section>
+            <h2>1. Site Name</h2>
+
+            <h3>BookNest</h3>
+
+            <p>
+                BookNest is a name that combines the idea of books with the
+                comfort of a nest. It represents a welcoming online space
+                where readers can discover books, explore different genres,
+                and develop better reading habits.
+            </p>
+
+            <p>
+                <strong>Proposed domain:</strong> booknest.org
+            </p>
+        </section>
+
+        <section>
+            <h2>2. Site Purpose</h2>
+
+            <p>
+                BookNest will provide a simple and welcoming hub for readers
+                to discover books and explore different genres. The website
+                will display book information such as titles, authors, genres,
+                publication years, and descriptions.
+            </p>
+
+            <p>
+                The site will also provide reading recommendations, useful
+                reading tips, and a form that allows visitors to submit their
+                reading interests or recommendations.
+            </p>
+        </section>
+
+        <section>
+            <h2>3. Target Audience and Scenarios</h2>
+
+            <p>
+                The target audience includes students, young adults, casual
+                readers, and anyone looking for new books to read.
+            </p>
+
+            <h3>Scenario 1</h3>
+            <p>
+                Where can I find interesting books based on different genres?
+            </p>
+
+            <h3>Scenario 2</h3>
+            <p>
+                How can I discover a new book to read when I do not know what
+                to choose?
+            </p>
+
+            <h3>Scenario 3</h3>
+            <p>
+                Where can I learn more about a book before deciding whether
+                to read it?
+            </p>
+        </section>
+
+        <section>
+            <h2>4. Color Scheme</h2>
+
+            <p>
+                The BookNest color scheme uses warm, traditional colors that
+                create a comfortable atmosphere associated with books,
+                libraries, and reading.
+            </p>
+
+            <ul>
+                <li>
+                    <span class="color-box primary"></span>
+                    <strong>#243447 - Deep Navy:</strong>
+                    Used for the header, footer, main headings, navigation,
+                    and important text.
+                </li>
+
+                <li>
+                    <span class="color-box secondary"></span>
+                    <strong>#D4A373 - Warm Gold:</strong>
+                    Used for accents, borders, buttons, and visual highlights.
+                </li>
+
+                <li>
+                    <span class="color-box accent"></span>
+                    <strong>#8B5E3C - Book Brown:</strong>
+                    Used for secondary headings and selected interface accents.
+                </li>
+
+                <li>
+                    <strong>#F8F5F0 - Warm Off-White:</strong>
+                    Used as the primary page background to create a comfortable
+                    reading environment.
+                </li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>5. Typography</h2>
+
+            <h3 style="font-family: 'Lora', serif;">Lora</h3>
+
+            <p>
+                Lora will be used for major headings and important titles.
+                Its traditional serif appearance supports the literary theme
+                of BookNest.
+            </p>
+
+            <h3 style="font-family: 'Poppins', sans-serif;">Poppins</h3>
+
+            <p>
+                Poppins will be used for body text, navigation, buttons,
+                descriptions, forms, and other interface elements because
+                it provides a clean and readable appearance.
+            </p>
+        </section>
+
+        <section>
+            <h2>6. Home Page Wireframe</h2>
+
+            <p>
+                The following sketches represent the planned structure of the
+                BookNest home page for small and large screens. The wireframes
+                focus on layout and content placement rather than final colors,
+                images, or detailed styling.
+            </p>
+
+            <div class="wireframe-container">
+
+                <div class="wireframe">
+                    <h3>Small Screen</h3>
+
+                    <div class="box">
+                        Header / Logo
+                    </div>
+
+                    <div class="box">
+                        Navigation
+                    </div>
+
+                    <div class="box hero-box">
+                        Hero / Welcome
+                    </div>
+
+                    <div class="box">
+                        Featured Books
+                    </div>
+
+                    <div class="box">
+                        Reading Tips
+                    </div>
+
+                    <div class="box">
+                        Popular Genres
+                    </div>
+
+                    <div class="box">
+                        Call to Action
+                    </div>
+
+                    <div class="box">
+                        Footer
+                    </div>
+                </div>
+
+                <div class="wireframe">
+                    <h3>Large Screen</h3>
+
+                    <div class="box">
+                        Header: Logo | Navigation
+                    </div>
+
+                    <div class="box hero-box">
+                        Large Hero / Welcome / Call to Action
+                    </div>
+
+                    <div class="book-grid">
+                        <div class="box">Featured Book</div>
+                        <div class="box">Featured Book</div>
+                        <div class="box">Featured Book</div>
+                        <div class="box">Featured Book</div>
+                    </div>
+
+                    <div class="box">
+                        Reading Tips | Popular Genres
+                    </div>
+
+                    <div class="box">
+                        Call to Action
+                    </div>
+
+                    <div class="box">
+                        Footer
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>BookNest | Individual Website Project</p>
+        <p>WDD 231 | Ifeoluwa Olalekan</p>
+    </footer>
+
+</body>
+
+</html>

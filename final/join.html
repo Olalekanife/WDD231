@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Join Book Haven | Book & Reading Hub</title>
+
+    <meta name="description"
+        content="Join Book Haven to connect with a community of readers, discover new books, and receive reading recommendations.">
+
+    <meta name="author" content="Ifeoluwa Olalekan">
+
+    <meta property="og:title" content="Join Book Haven">
+    <meta property="og:description" content="Join Book Haven and become part of a community of passionate readers.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://olalekanife.github.io/wdd231/final/join.html">
+
+    <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+
+    <link rel="stylesheet" href="styles/main.css">
+
+    <script src="scripts/main.js" type="module"></script>
+</head>
+
+<body>
+
+    <header class="site-header">
+
+        <a class="logo" href="index.html" aria-label="Book Haven home">
+            <span class="logo-icon">📚</span>
+            <span>
+                <strong>Book Haven</strong>
+                <small>Book & Reading Hub</small>
+            </span>
+        </a>
+
+        <button id="menu-button" class="menu-button" type="button" aria-label="Open navigation menu"
+            aria-expanded="false" aria-controls="main-nav">
+            ☰
+        </button>
+
+        <nav id="main-nav" class="main-nav" aria-label="Main navigation">
+
+            <a href="index.html">Home</a>
+
+            <a href="books.html">Books</a>
+
+            <a href="join.html" class="active">Join</a>
+
+        </nav>
+
+    </header>
+
+    <main>
+
+        <section class="page-hero">
+
+            <div>
+                <p class="eyebrow">JOIN OUR COMMUNITY</p>
+
+                <h1>Become Part of Book Haven</h1>
+
+                <p>
+                    Share your love of reading, discover new stories,
+                    and connect with other readers.
+                </p>
+            </div>
+
+        </section>
+
+        <section class="form-section">
+
+            <div class="form-intro">
+
+                <p class="eyebrow">GET STARTED</p>
+
+                <h2>Join the Reading Community</h2>
+
+                <p>
+                    Complete the form below to create your Book Haven
+                    membership profile. Your information will be displayed
+                    on our confirmation page after submission.
+                </p>
+
+                <div class="join-benefits">
+
+                    <h3>Membership Benefits</h3>
+
+                    <ul>
+                        <li>Discover recommended books</li>
+                        <li>Explore different reading categories</li>
+                        <li>Build better reading habits</li>
+                        <li>Connect with fellow readers</li>
+                    </ul>
+
+                </div>
+
+            </div>
+
+            <form class="join-form" action="form-action.html" method="get">
+
+                <fieldset>
+
+                    <legend>Personal Information</legend>
+
+                    <label for="first-name">
+                        First Name
+                        <span aria-hidden="true">*</span>
+                    </label>
+
+                    <input type="text" id="first-name" name="first-name" title="Enter your first name"
+                        autocomplete="given-name" required>
+
+                    <label for="last-name">
+                        Last Name
+                        <span aria-hidden="true">*</span>
+                    </label>
+
+                    <input type="text" id="last-name" name="last-name" title="Enter your last name"
+                        autocomplete="family-name" required>
+
+                    <label for="email">
+                        Email Address
+                        <span aria-hidden="true">*</span>
+                    </label>
+
+                    <input type="email" id="email" name="email" title="Enter a valid email address" autocomplete="email"
+                        placeholder="example@email.com" required>
+
+                    <label for="favorite-genre">
+                        Favorite Reading Genre
+                    </label>
+
+                    <select id="favorite-genre" name="favorite-genre">
+
+                        <option value="">Select a genre</option>
+                        <option value="fiction">Fiction</option>
+                        <option value="romance">Romance</option>
+                        <option value="mystery">Mystery</option>
+                        <option value="fantasy">Fantasy</option>
+                        <option value="science-fiction">Science Fiction</option>
+                        <option value="biography">Biography</option>
+                        <option value="self-development">Self-Development</option>
+                        <option value="history">History</option>
+
+                    </select>
+
+                </fieldset>
+
+                <fieldset>
+
+                    <legend>Reading Preferences</legend>
+
+                    <label for="reading-frequency">
+                        How often do you read?
+                    </label>
+
+                    <select id="reading-frequency" name="reading-frequency">
+
+                        <option value="">Select an option</option>
+                        <option value="daily">Every day</option>
+                        <option value="weekly">Several times a week</option>
+                        <option value="monthly">A few times a month</option>
+                        <option value="occasionally">Occasionally</option>
+
+                    </select>
+
+                    <label for="favorite-book">
+                        Favorite Book
+                    </label>
+
+                    <input type="text" id="favorite-book" name="favorite-book"
+                        title="Enter the title of your favorite book">
+
+                    <label for="message">
+                        Tell us about your reading goals
+                    </label>
+
+                    <textarea id="message" name="message" rows="5" title="Tell us about your reading goals"
+                        placeholder="What would you like to read or achieve?"></textarea>
+
+                </fieldset>
+
+                <button class="primary-button" type="submit">
+                    Join Book Haven
+                </button>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+
+        <div>
+            <h2>Book Haven</h2>
+
+            <p>
+                A simple place for readers to discover,
+                explore, and enjoy great books.
+            </p>
+        </div>
+
+        <div>
+            <h3>Quick Links</h3>
+
+            <a href="index.html">Home</a>
+            <a href="books.html">Books</a>
+            <a href="join.html">Join</a>
+            <a href="attributions.html">Attributions</a>
+        </div>
+
+        <div>
+            <h3>Project</h3>
+
+            <p>WDD 231 Individual Website Project</p>
+
+            <p>
+                <a href="#" aria-label="Project demonstration video">
+                    Project Video
+                </a>
+            </p>
+
+            <p>
+                &copy; <span id="current-year"></span>
+                Ifeoluwa Olalekan
+            </p>
+        </div>
+
+    </footer>
+
+</body>
+
+</html>

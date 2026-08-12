@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>BookNest | Discover Your Next Great Read</title>
+
+    <meta name="description"
+        content="BookNest helps readers discover interesting books, explore genres, and build better reading habits.">
+
+    <meta name="author" content="Ifeoluwa Olalekan">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="BookNest | Discover Your Next Great Read">
+    <meta property="og:description"
+        content="Explore books, discover new genres, and find your next great read with BookNest.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://olalekanife.github.io/wdd231/booknest/">
+    <meta property="og:image" content="https://olalekanife.github.io/wdd231/booknest/images/booknest-social.webp">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Lora:wght@400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Favicon -->
+    <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="styles/styles.css">
+
+    <!-- JavaScript -->
+    <script type="module" src="scripts/main.js"></script>
+</head>
+
+<body>
+
+    <header>
+        <div class="header-container">
+
+            <a href="index.html" class="logo" aria-label="BookNest home">
+                <img src="images/logo.svg" alt="BookNest logo" width="55" height="55">
+                <span>BookNest</span>
+            </a>
+
+            <button id="menu-button" type="button" aria-label="Open navigation menu" aria-expanded="false"
+                aria-controls="main-navigation">
+                ☰
+            </button>
+
+            <nav id="main-navigation" aria-label="Main navigation">
+                <ul>
+                    <li>
+                        <a href="index.html" class="active">Home</a>
+                    </li>
+
+                    <li>
+                        <a href="books.html">Explore Books</a>
+                    </li>
+
+                    <li>
+                        <a href="about.html">About</a>
+                    </li>
+                </ul>
+            </nav>
+
+        </div>
+    </header>
+
+    <main>
+
+        <!-- Hero -->
+        <section class="hero">
+
+            <div class="hero-content">
+                <p class="eyebrow">WELCOME TO BOOKNEST</p>
+
+                <h1>Find a Book Worth Getting Lost In</h1>
+
+                <p>
+                    Discover inspiring stories, explore new genres,
+                    and find your next favorite book in one welcoming
+                    reading hub.
+                </p>
+
+                <a href="books.html" class="button">
+                    Explore Books
+                </a>
+            </div>
+
+        </section>
+
+        <!-- Introduction -->
+        <section class="intro section-container">
+
+            <div>
+                <p class="eyebrow">YOUR READING JOURNEY</p>
+
+                <h2>A Cozy Place for Curious Readers</h2>
+
+                <p>
+                    Whether you are looking for an unforgettable story,
+                    a useful book to learn from, or something completely
+                    outside your usual genre, BookNest makes discovering
+                    your next read simple.
+                </p>
+
+                <a href="about.html" class="text-link">
+                    Learn more about BookNest
+                </a>
+            </div>
+
+        </section>
+
+        <!-- Featured Books -->
+        <section class="featured section-container">
+
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">FEATURED READS</p>
+                    <h2>Books to Explore</h2>
+                </div>
+
+                <a href="books.html" class="text-link">
+                    View all books
+                </a>
+            </div>
+
+            <div id="featured-books" class="book-grid">
+                <p>Loading books...</p>
+            </div>
+
+        </section>
+
+        <!-- Reading Tips -->
+        <section class="reading-tips section-container">
+
+            <div class="section-heading">
+                <p class="eyebrow">READ BETTER</p>
+                <h2>Simple Reading Tips</h2>
+            </div>
+
+            <div class="tips-grid">
+
+                <article class="tip-card">
+                    <h3>Set a Small Goal</h3>
+                    <p>
+                        Start with a few pages each day. Small,
+                        consistent progress can turn into a lasting
+                        reading habit.
+                    </p>
+                </article>
+
+                <article class="tip-card">
+                    <h3>Explore Different Genres</h3>
+                    <p>
+                        Do not stay in one lane. Trying different genres
+                        can introduce you to stories and ideas you never
+                        expected to enjoy.
+                    </p>
+                </article>
+
+                <article class="tip-card">
+                    <h3>Keep a Reading List</h3>
+                    <p>
+                        Save books that catch your attention so you always
+                        have something interesting waiting for you.
+                    </p>
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- Call to Action -->
+        <section class="cta section-container">
+
+            <div>
+                <p class="eyebrow">READY TO READ?</p>
+
+                <h2>Your Next Great Book Could Be Waiting</h2>
+
+                <p>
+                    Browse our collection and discover something new today.
+                </p>
+
+                <a href="books.html" class="button">
+                    Start Exploring
+                </a>
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+
+        <div class="footer-container">
+
+            <div>
+                <a href="index.html" class="footer-logo">
+                    <img src="images/logo.svg" alt="BookNest logo" width="45" height="45">
+                    <span>BookNest</span>
+                </a>
+
+                <p>
+                    Discover books. Build habits. Keep reading.
+                </p>
+            </div>
+
+            <div>
+                <h2>Quick Links</h2>
+
+                <ul>
+                    <li>
+                        <a href="index.html">Home</a>
+                    </li>
+
+                    <li>
+                        <a href="books.html">Explore Books</a>
+                    </li>
+
+                    <li>
+                        <a href="about.html">About</a>
+                    </li>
+
+                    <li>
+                        <a href="attributions.html">Attributions</a>
+                    </li>
+                </ul>
+            </div>
+
+            <div>
+                <h2>Project</h2>
+
+                <p>WDD 231 Individual Website Project</p>
+
+                <p>
+                    <a href="#" id="video-link">
+                        Project Demonstration Video
+                    </a>
+                </p>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>
+                &copy; <span id="current-year"></span> BookNest |
+                Ifeoluwa Olalekan
+            </p>
+
+            <p>
+                All rights reserved.
+            </p>
+        </div>
+
+    </footer>
+
+</body>
+
+</html>
